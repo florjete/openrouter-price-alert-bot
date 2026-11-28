@@ -246,8 +246,8 @@
     "id": "thinkingmachines/inkling-2-small",
     "name": "Thinking Machines: Inkling 2 Small",
     "provider": "thinkingmachines",
-    "price_per_1k_input": 3e-07,
-    "price_per_1k_output": 1e-06,
+    "price_per_1k_input": 1.5e-07,
+    "price_per_1k_output": 5e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -526,7 +526,7 @@
     "name": "NVIDIA: Nemotron 3.5 Super VL",
     "provider": "nvidia",
     "price_per_1k_input": 1.5e-07,
-    "price_per_1k_output": 4.7e-07,
+    "price_per_1k_output": 4.5e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1047,8 +1047,8 @@
     "id": "deepseek/deepseek-v4.1-flash",
     "name": "DeepSeek: DeepSeek V4.1 Flash",
     "provider": "deepseek",
-    "price_per_1k_input": 5.07e-08,
-    "price_per_1k_output": 2.028e-07,
+    "price_per_1k_input": 5.1e-08,
+    "price_per_1k_output": 5.67e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1398,7 +1398,7 @@
     "id": "nvidia/nemotron-3.5-lightning",
     "name": "NVIDIA: Nemotron 3.5 Lightning",
     "provider": "nvidia",
-    "price_per_1k_input": 7e-08,
+    "price_per_1k_input": 5e-08,
     "price_per_1k_output": 2e-07,
     "context_length": 1048576,
     "updated_at": ""
@@ -1480,7 +1480,7 @@
     "name": "DeepSeek: DeepSeek V4 Flash 0731",
     "provider": "deepseek",
     "price_per_1k_input": 4.56e-08,
-    "price_per_1k_output": 3e-07,
+    "price_per_1k_output": 2.7e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1830,8 +1830,8 @@
     "id": "z-ai/glm-5.2",
     "name": "Z.ai: GLM 5.2",
     "provider": "z-ai",
-    "price_per_1k_input": 6.2e-07,
-    "price_per_1k_output": 2.42e-06,
+    "price_per_1k_input": 7e-09,
+    "price_per_1k_output": 6.8e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2109,8 +2109,8 @@
     "id": "~moonshotai/kimi-latest",
     "name": "MoonshotAI: Kimi Latest",
     "provider": "~moonshotai",
-    "price_per_1k_input": 1.824e-07,
-    "price_per_1k_output": 1.10055e-05,
+    "price_per_1k_input": 1.453e-07,
+    "price_per_1k_output": 1.22894e-05,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2208,8 +2208,8 @@
     "id": "deepseek/deepseek-v4-pro",
     "name": "DeepSeek: DeepSeek V4 Pro 0423",
     "provider": "deepseek",
-    "price_per_1k_input": 6.9473e-07,
-    "price_per_1k_output": 1.544e-06,
+    "price_per_1k_input": 8.9e-07,
+    "price_per_1k_output": 1.5069e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2280,8 +2280,8 @@
     "id": "google/gemma-4-26b-a4b-it",
     "name": "Google: Gemma 4 26B A4B ",
     "provider": "google",
-    "price_per_1k_input": 9e-08,
-    "price_per_1k_output": 3e-07,
+    "price_per_1k_input": 6.75e-08,
+    "price_per_1k_output": 2.25e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2469,8 +2469,8 @@
     "id": "qwen/qwen3.5-9b",
     "name": "Qwen: Qwen3.5-9B",
     "provider": "qwen",
-    "price_per_1k_input": 1e-07,
-    "price_per_1k_output": 2.5e-07,
+    "price_per_1k_input": 8.5e-08,
+    "price_per_1k_output": 1.25e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -3411,15 +3411,6 @@
     "updated_at": ""
   },
   {
-    "id": "qwen/qwen3-235b-a22b-thinking-2507",
-    "name": "Qwen: Qwen3 235B A22B Thinking 2507",
-    "provider": "qwen",
-    "price_per_1k_input": 4.5e-07,
-    "price_per_1k_output": 3.5e-06,
-    "context_length": 128000,
-    "updated_at": ""
-  },
-  {
     "id": "qwen/qwen3-coder",
     "name": "Qwen: Qwen3 Coder 480B A35B",
     "provider": "qwen",
@@ -3567,8 +3558,8 @@
     "id": "deepseek/deepseek-r1-0528",
     "name": "DeepSeek: R1 0528",
     "provider": "deepseek",
-    "price_per_1k_input": 5.71e-07,
-    "price_per_1k_output": 2.286e-06,
+    "price_per_1k_input": 5e-07,
+    "price_per_1k_output": 2.18e-06,
     "context_length": 163840,
     "updated_at": ""
   },
@@ -3729,8 +3720,8 @@
     "id": "google/gemma-3-4b-it",
     "name": "Google: Gemma 3 4B",
     "provider": "google",
-    "price_per_1k_input": 5e-08,
-    "price_per_1k_output": 1e-07,
+    "price_per_1k_input": 4e-08,
+    "price_per_1k_output": 5e-08,
     "context_length": 131072,
     "updated_at": ""
   },
