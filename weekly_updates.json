@@ -77,5 +77,91 @@
       "Openrouter": [],
       "Typesafe": []
     }
+  },
+  {
+    "date": "2026-12-03",
+    "changes": {
+      "~recursive": [
+        "\ud83c\udd95 [Flint Latest (free)](<https://openrouter.ai/chat?models=~recursive/flint-latest:free&noembed=1>) added"
+      ],
+      "Recursive": [
+        "\ud83c\udd95 [Flint 1.1 (free)](<https://openrouter.ai/chat?models=recursive/flint-v1.1:free&noembed=1>) added"
+      ],
+      "Z-ai": [
+        "\ud83c\udd95 [GLM 5.3 Flash (TEE)](<https://openrouter.ai/chat?models=z-ai/glm-5.3-flash:tee&noembed=1>) added"
+      ],
+      "Amazon": [],
+      "Scaledown": [],
+      "~google": [],
+      "~moonshotai": [],
+      "Stepfun": [],
+      "Inclusionai": [],
+      "Upstage": [],
+      "Xiaomi": [],
+      "Thinkingmachines": [],
+      "Radixark": [],
+      "Mistralai": [],
+      "Google": [],
+      "Openai": [],
+      "Tencent": [],
+      "Qwen": [],
+      "Baidu": [],
+      "Anthropic": [],
+      "Meta": [],
+      "Liquid": [],
+      "Kt": [],
+      "Ricursiveai": [],
+      "Motif-technologies": [],
+      "Particle-ai": [
+        "\ud83c\udd95 [Particle-1 (free)](<https://openrouter.ai/chat?models=particle-ai/particle-1:free&noembed=1>) added"
+      ],
+      "Moonshotai": [],
+      "Minimax": [],
+      "Deepseek": [
+        "\ud83c\udd95 [DeepSeek V4.1 Flash 1017 (TEE)](<https://openrouter.ai/chat?models=deepseek/deepseek-v4.1-flash-1017:tee&noembed=1>) added"
+      ],
+      "Elorian": [],
+      "Reflection": [],
+      "Prism-ml": [],
+      "Nvidia": [],
+      "~unbiased": [],
+      "Perceptron": [],
+      "Fireworks": [],
+      "Aion-labs": [],
+      "Cohere": [],
+      "X-ai": [],
+      "~deepseek": [
+        "\ud83c\udd95 [DeepSeek Flash Latest (TEE)](<https://openrouter.ai/chat?models=~deepseek/deepseek-flash-latest:tee&noembed=1>) added"
+      ],
+      "Inference-net": [],
+      "~openai": [],
+      "Sakana": [],
+      "Ibm-granite": [],
+      "~z-ai": [
+        "\ud83c\udd95 [GLM Flash Latest (TEE)](<https://openrouter.ai/chat?models=~z-ai/glm-flash-latest:tee&noembed=1>) added"
+      ],
+      "Bytedance-seed": [],
+      "~x-ai": [],
+      "~anthropic": [],
+      "Rekaai": [],
+      "Writer": [],
+      "Relace": [],
+      "Perplexity": [],
+      "Thedrummer": [],
+      "Nousresearch": [],
+      "Bytedance": [],
+      "Cognitivecomputations": [],
+      "Tngtech": [],
+      "Morph": [],
+      "Meta-llama": [],
+      "Microsoft": [],
+      "Anthracite-org": [],
+      "Sao10k": [],
+      "Mancer": [],
+      "Undi95": [],
+      "Gryphe": [],
+      "Openrouter": [],
+      "Typesafe": []
+    }
   }
 ]
