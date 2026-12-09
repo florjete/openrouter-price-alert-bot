@@ -21,8 +21,8 @@
     "id": "qwen/qwen4-35b-a3b",
     "name": "Qwen: Qwen4 35B A3B",
     "provider": "qwen",
-    "price_per_1k_input": 6e-08,
-    "price_per_1k_output": 3.6e-07,
+    "price_per_1k_input": 2.4e-08,
+    "price_per_1k_output": 1.44e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -338,7 +338,7 @@
     "provider": "inclusionai",
     "price_per_1k_input": 3e-07,
     "price_per_1k_output": 9e-07,
-    "context_length": 262144,
+    "context_length": 1048576,
     "updated_at": ""
   },
   {
@@ -1110,7 +1110,7 @@
     "id": "~deepseek/deepseek-pro-latest",
     "name": "DeepSeek: DeepSeek Pro Latest",
     "provider": "~deepseek",
-    "price_per_1k_input": 1.259e-07,
+    "price_per_1k_input": 1.294e-07,
     "price_per_1k_output": 4.4e-06,
     "context_length": 1048576,
     "updated_at": ""
@@ -1218,7 +1218,7 @@
     "id": "deepseek/deepseek-v4.1-flash",
     "name": "DeepSeek: DeepSeek V4.1 Flash",
     "provider": "deepseek",
-    "price_per_1k_input": 5e-08,
+    "price_per_1k_input": 1.2e-07,
     "price_per_1k_output": 4.8e-07,
     "context_length": 1048576,
     "updated_at": ""
@@ -1350,19 +1350,10 @@
     "updated_at": ""
   },
   {
-    "id": "tencent/hy4-preview",
-    "name": "Tencent: Hy4 preview",
-    "provider": "tencent",
-    "price_per_1k_input": 8.34e-07,
-    "price_per_1k_output": 2.501e-06,
-    "context_length": 1048576,
-    "updated_at": ""
-  },
-  {
     "id": "~z-ai/glm-flash-latest",
     "name": "Z.ai: GLM Flash Latest",
     "provider": "~z-ai",
-    "price_per_1k_input": 3.99e-08,
+    "price_per_1k_input": 3.56e-08,
     "price_per_1k_output": 7.84e-08,
     "context_length": 1048576,
     "updated_at": ""
@@ -1507,7 +1498,7 @@
     "name": "Qwen: Qwen3.8 27B (TEE)",
     "provider": "qwen",
     "price_per_1k_input": 3.4e-08,
-    "price_per_1k_output": 1.25e-06,
+    "price_per_1k_output": 1.44e-06,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -1551,7 +1542,7 @@
     "id": "deepseek/deepseek-v4-pro-0813",
     "name": "DeepSeek: DeepSeek V4 Pro 0813",
     "provider": "deepseek",
-    "price_per_1k_input": 1.259e-07,
+    "price_per_1k_input": 1.294e-07,
     "price_per_1k_output": 4.4e-06,
     "context_length": 1048576,
     "updated_at": ""
@@ -1650,8 +1641,8 @@
     "id": "deepseek/deepseek-v4-flash-0731",
     "name": "DeepSeek: DeepSeek V4 Flash 0731",
     "provider": "deepseek",
-    "price_per_1k_input": 4.58e-08,
-    "price_per_1k_output": 2.7e-07,
+    "price_per_1k_input": 6e-08,
+    "price_per_1k_output": 1.8e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1758,8 +1749,8 @@
     "id": "thinkingmachines/inkling",
     "name": "Thinking Machines: Inkling",
     "provider": "thinkingmachines",
-    "price_per_1k_input": 1e-06,
-    "price_per_1k_output": 4.05e-06,
+    "price_per_1k_input": 1.25e-06,
+    "price_per_1k_output": 5.0625e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2055,8 +2046,8 @@
     "id": "nvidia/nemotron-3-ultra-550b-a55b",
     "name": "NVIDIA: Nemotron 3 Ultra",
     "provider": "nvidia",
-    "price_per_1k_input": 2.5e-07,
-    "price_per_1k_output": 2e-06,
+    "price_per_1k_input": 3e-07,
+    "price_per_1k_output": 1.2e-06,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2379,8 +2370,8 @@
     "id": "deepseek/deepseek-v4-pro",
     "name": "DeepSeek: DeepSeek V4 Pro 0423",
     "provider": "deepseek",
-    "price_per_1k_input": 6.6431e-07,
-    "price_per_1k_output": 1.5722e-06,
+    "price_per_1k_input": 6.153e-07,
+    "price_per_1k_output": 1.5075e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2442,8 +2433,8 @@
     "id": "z-ai/glm-5.1",
     "name": "Z.ai: GLM 5.1",
     "provider": "z-ai",
-    "price_per_1k_input": 7.644e-07,
-    "price_per_1k_output": 2.4024e-06,
+    "price_per_1k_input": 9.394e-07,
+    "price_per_1k_output": 2.9524e-06,
     "context_length": 204800,
     "updated_at": ""
   },
@@ -2451,8 +2442,8 @@
     "id": "z-ai/glm-5.1:tee",
     "name": "Z.ai: GLM 5.1 (TEE)",
     "provider": "z-ai",
-    "price_per_1k_input": 7.65e-07,
-    "price_per_1k_output": 2.475e-06,
+    "price_per_1k_input": 9.4e-07,
+    "price_per_1k_output": 2.95e-06,
     "context_length": 202752,
     "updated_at": ""
   },
@@ -2460,8 +2451,8 @@
     "id": "google/gemma-4-26b-a4b-it",
     "name": "Google: Gemma 4 26B A4B ",
     "provider": "google",
-    "price_per_1k_input": 7.65e-08,
-    "price_per_1k_output": 2.295e-07,
+    "price_per_1k_input": 4.455e-08,
+    "price_per_1k_output": 1.6335e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2478,7 +2469,7 @@
     "id": "google/gemma-4-26b-a4b-it:tee",
     "name": "Google: Gemma 4 26B A4B  (TEE)",
     "provider": "google",
-    "price_per_1k_input": 4.33e-08,
+    "price_per_1k_input": 4.98e-08,
     "price_per_1k_output": 1.59e-07,
     "context_length": 262144,
     "updated_at": ""
@@ -2487,8 +2478,8 @@
     "id": "google/gemma-4-31b-it",
     "name": "Google: Gemma 4 31B",
     "provider": "google",
-    "price_per_1k_input": 2e-07,
-    "price_per_1k_output": 4e-07,
+    "price_per_1k_input": 1e-07,
+    "price_per_1k_output": 3.4e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2505,7 +2496,7 @@
     "id": "google/gemma-4-31b-it:tee",
     "name": "Google: Gemma 4 31B (TEE)",
     "provider": "google",
-    "price_per_1k_input": 9.6e-08,
+    "price_per_1k_input": 1.104e-07,
     "price_per_1k_output": 2.96e-07,
     "context_length": 131072,
     "updated_at": ""
@@ -2667,8 +2658,8 @@
     "id": "qwen/qwen3.5-9b",
     "name": "Qwen: Qwen3.5-9B",
     "provider": "qwen",
-    "price_per_1k_input": 8.5e-08,
-    "price_per_1k_output": 1.25e-07,
+    "price_per_1k_input": 8.1e-08,
+    "price_per_1k_output": 1.19e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2758,7 +2749,7 @@
     "name": "Qwen: Qwen3.5-27B (TEE)",
     "provider": "qwen",
     "price_per_1k_input": 1.8e-07,
-    "price_per_1k_output": 1.5e-06,
+    "price_per_1k_output": 1.725e-06,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -3540,8 +3531,8 @@
     "id": "qwen/qwen3-coder-30b-a3b-instruct",
     "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
     "provider": "qwen",
-    "price_per_1k_input": 7e-08,
-    "price_per_1k_output": 2.8e-07,
+    "price_per_1k_input": 1.5e-07,
+    "price_per_1k_output": 6e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -3603,8 +3594,8 @@
     "id": "qwen/qwen3-235b-a22b-2507",
     "name": "Qwen: Qwen3 235B A22B Instruct 2507",
     "provider": "qwen",
-    "price_per_1k_input": 1.4e-07,
-    "price_per_1k_output": 8e-07,
+    "price_per_1k_input": 9e-08,
+    "price_per_1k_output": 5.5e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -3837,8 +3828,8 @@
     "id": "google/gemma-3-4b-it",
     "name": "Google: Gemma 3 4B",
     "provider": "google",
-    "price_per_1k_input": 4e-08,
-    "price_per_1k_output": 5e-08,
+    "price_per_1k_input": 5e-08,
+    "price_per_1k_output": 1e-07,
     "context_length": 131072,
     "updated_at": ""
   },
