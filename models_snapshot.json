@@ -1,5 +1,23 @@
 [
   {
+    "id": "openai/gpt-6.3-astra",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "provider": "openai",
+    "price_per_1k_input": 8e-06,
+    "price_per_1k_output": 4e-05,
+    "context_length": 1050000,
+    "updated_at": ""
+  },
+  {
+    "id": "openai/gpt-6.3-astra:batch",
+    "name": "OpenAI: GPT-6.3 Astra (batch)",
+    "provider": "openai",
+    "price_per_1k_input": 4e-06,
+    "price_per_1k_output": 2e-05,
+    "context_length": 1050000,
+    "updated_at": ""
+  },
+  {
     "id": "google/gemini-nano-banana-3",
     "name": "Google: Nano Banana 3",
     "provider": "google",
@@ -129,8 +147,8 @@
     "id": "~moonshotai/kimi-pro-latest",
     "name": "MoonshotAI: Kimi Pro Latest",
     "provider": "~moonshotai",
-    "price_per_1k_input": 2.53e-07,
-    "price_per_1k_output": 8.1e-06,
+    "price_per_1k_input": 2.403e-07,
+    "price_per_1k_output": 8.1523e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -338,7 +356,7 @@
     "provider": "inclusionai",
     "price_per_1k_input": 3e-07,
     "price_per_1k_output": 9e-07,
-    "context_length": 1048576,
+    "context_length": 262144,
     "updated_at": ""
   },
   {
@@ -399,8 +417,8 @@
     "id": "thinkingmachines/inkling-2-small",
     "name": "Thinking Machines: Inkling 2 Small",
     "provider": "thinkingmachines",
-    "price_per_1k_input": 1.5e-07,
-    "price_per_1k_output": 5e-07,
+    "price_per_1k_input": 3e-07,
+    "price_per_1k_output": 1e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1101,8 +1119,8 @@
     "id": "~deepseek/deepseek-pro-latest",
     "name": "DeepSeek: DeepSeek Pro Latest",
     "provider": "~deepseek",
-    "price_per_1k_input": 1.386e-07,
-    "price_per_1k_output": 4.158e-07,
+    "price_per_1k_input": 5.4912e-07,
+    "price_per_1k_output": 1.64736e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1209,8 +1227,8 @@
     "id": "deepseek/deepseek-v4.1-flash",
     "name": "DeepSeek: DeepSeek V4.1 Flash",
     "provider": "deepseek",
-    "price_per_1k_input": 4.98e-08,
-    "price_per_1k_output": 1.992e-07,
+    "price_per_1k_input": 5e-08,
+    "price_per_1k_output": 4.8e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1362,8 +1380,8 @@
     "id": "qwen/qwen3.8-flash",
     "name": "Qwen: Qwen3.8 Flash",
     "provider": "qwen",
-    "price_per_1k_input": 1.13e-07,
-    "price_per_1k_output": 3.82e-07,
+    "price_per_1k_input": 1.5e-07,
+    "price_per_1k_output": 4.7e-07,
     "context_length": 1000000,
     "updated_at": ""
   },
@@ -1371,8 +1389,8 @@
     "id": "z-ai/glm-5.3-flash",
     "name": "Z.ai: GLM 5.3 Flash",
     "provider": "z-ai",
-    "price_per_1k_input": 1.05e-07,
-    "price_per_1k_output": 3.4e-07,
+    "price_per_1k_input": 7.4e-08,
+    "price_per_1k_output": 2.4e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1470,8 +1488,8 @@
     "id": "qwen/qwen3.8-27b",
     "name": "Qwen: Qwen3.8 27B",
     "provider": "qwen",
-    "price_per_1k_input": 6e-08,
-    "price_per_1k_output": 1.96e-06,
+    "price_per_1k_input": 4e-08,
+    "price_per_1k_output": 1.35e-06,
     "context_length": 1024000,
     "updated_at": ""
   },
@@ -1488,7 +1506,7 @@
     "id": "qwen/qwen3.8-27b:tee",
     "name": "Qwen: Qwen3.8 27B (TEE)",
     "provider": "qwen",
-    "price_per_1k_input": 3.4e-08,
+    "price_per_1k_input": 6e-08,
     "price_per_1k_output": 1.25e-06,
     "context_length": 262144,
     "updated_at": ""
@@ -1740,8 +1758,8 @@
     "id": "thinkingmachines/inkling",
     "name": "Thinking Machines: Inkling",
     "provider": "thinkingmachines",
-    "price_per_1k_input": 1.25e-06,
-    "price_per_1k_output": 5.0625e-06,
+    "price_per_1k_input": 1.2e-06,
+    "price_per_1k_output": 5e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1914,15 +1932,6 @@
     "price_per_1k_input": 3e-06,
     "price_per_1k_output": 6e-06,
     "context_length": 131072,
-    "updated_at": ""
-  },
-  {
-    "id": "tencent/hy3",
-    "name": "Tencent: Hy3",
-    "provider": "tencent",
-    "price_per_1k_input": 1.32e-07,
-    "price_per_1k_output": 5.28e-07,
-    "context_length": 262144,
     "updated_at": ""
   },
   {
@@ -2298,8 +2307,8 @@
     "id": "qwen/qwen3.6-35b-a3b",
     "name": "Qwen: Qwen3.6 35B A3B",
     "provider": "qwen",
-    "price_per_1k_input": 1.2e-07,
-    "price_per_1k_output": 9e-07,
+    "price_per_1k_input": 1.16e-07,
+    "price_per_1k_output": 8.72e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2361,8 +2370,8 @@
     "id": "deepseek/deepseek-v4-pro",
     "name": "DeepSeek: DeepSeek V4 Pro 0423",
     "provider": "deepseek",
-    "price_per_1k_input": 5.0207e-07,
-    "price_per_1k_output": 1.5721e-06,
+    "price_per_1k_input": 3.8039e-07,
+    "price_per_1k_output": 1.5791e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2397,8 +2406,8 @@
     "id": "moonshotai/kimi-k2.6",
     "name": "MoonshotAI: Kimi K2.6",
     "provider": "moonshotai",
-    "price_per_1k_input": 9.5e-07,
-    "price_per_1k_output": 4e-06,
+    "price_per_1k_input": 6.5e-07,
+    "price_per_1k_output": 3.41e-06,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2442,8 +2451,8 @@
     "id": "google/gemma-4-26b-a4b-it",
     "name": "Google: Gemma 4 26B A4B ",
     "provider": "google",
-    "price_per_1k_input": 3.2878e-08,
-    "price_per_1k_output": 1.20553e-07,
+    "price_per_1k_input": 6.75e-08,
+    "price_per_1k_output": 2.025e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2460,8 +2469,8 @@
     "id": "google/gemma-4-26b-a4b-it:tee",
     "name": "Google: Gemma 4 26B A4B  (TEE)",
     "provider": "google",
-    "price_per_1k_input": 4.33e-08,
-    "price_per_1k_output": 1.59e-07,
+    "price_per_1k_input": 3.2e-08,
+    "price_per_1k_output": 1.17e-07,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -3240,15 +3249,6 @@
     "updated_at": ""
   },
   {
-    "id": "openai/gpt-5-image",
-    "name": "OpenAI: GPT-5 Image",
-    "provider": "openai",
-    "price_per_1k_input": 1e-05,
-    "price_per_1k_output": 1e-05,
-    "context_length": 400000,
-    "updated_at": ""
-  },
-  {
     "id": "google/gemini-2.5-flash-image",
     "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
     "provider": "google",
@@ -3264,24 +3264,6 @@
     "price_per_1k_input": 1.5e-07,
     "price_per_1k_output": 6e-07,
     "context_length": 262144,
-    "updated_at": ""
-  },
-  {
-    "id": "openai/gpt-5-pro",
-    "name": "OpenAI: GPT-5 Pro",
-    "provider": "openai",
-    "price_per_1k_input": 1.5e-05,
-    "price_per_1k_output": 0.00012,
-    "context_length": 400000,
-    "updated_at": ""
-  },
-  {
-    "id": "openai/gpt-5-pro:batch",
-    "name": "OpenAI: GPT-5 Pro (batch)",
-    "provider": "openai",
-    "price_per_1k_input": 7.5e-06,
-    "price_per_1k_output": 6e-05,
-    "context_length": 400000,
     "updated_at": ""
   },
   {
@@ -3402,15 +3384,6 @@
     "updated_at": ""
   },
   {
-    "id": "openai/gpt-5:batch",
-    "name": "OpenAI: GPT-5 (batch)",
-    "provider": "openai",
-    "price_per_1k_input": 6.25e-07,
-    "price_per_1k_output": 5e-06,
-    "context_length": 400000,
-    "updated_at": ""
-  },
-  {
     "id": "openai/gpt-5-mini",
     "name": "OpenAI: GPT-5 Mini",
     "provider": "openai",
@@ -3420,29 +3393,11 @@
     "updated_at": ""
   },
   {
-    "id": "openai/gpt-5-mini:batch",
-    "name": "OpenAI: GPT-5 Mini (batch)",
-    "provider": "openai",
-    "price_per_1k_input": 1.25e-07,
-    "price_per_1k_output": 1e-06,
-    "context_length": 400000,
-    "updated_at": ""
-  },
-  {
     "id": "openai/gpt-5-nano",
     "name": "OpenAI: GPT-5 Nano",
     "provider": "openai",
     "price_per_1k_input": 5e-08,
     "price_per_1k_output": 4e-07,
-    "context_length": 400000,
-    "updated_at": ""
-  },
-  {
-    "id": "openai/gpt-5-nano:batch",
-    "name": "OpenAI: GPT-5 Nano (batch)",
-    "provider": "openai",
-    "price_per_1k_input": 2.5e-08,
-    "price_per_1k_output": 2e-07,
     "context_length": 400000,
     "updated_at": ""
   },
@@ -3654,15 +3609,6 @@
     "updated_at": ""
   },
   {
-    "id": "openai/o3-pro",
-    "name": "OpenAI: o3 Pro",
-    "provider": "openai",
-    "price_per_1k_input": 2e-05,
-    "price_per_1k_output": 8e-05,
-    "context_length": 200000,
-    "updated_at": ""
-  },
-  {
     "id": "google/gemini-2.5-pro-preview",
     "name": "Google: Gemini 2.5 Pro Preview 06-05",
     "provider": "google",
@@ -3714,24 +3660,6 @@
     "price_per_1k_input": 8e-08,
     "price_per_1k_output": 2.8e-07,
     "context_length": 131072,
-    "updated_at": ""
-  },
-  {
-    "id": "openai/o3",
-    "name": "OpenAI: o3",
-    "provider": "openai",
-    "price_per_1k_input": 2e-06,
-    "price_per_1k_output": 8e-06,
-    "context_length": 200000,
-    "updated_at": ""
-  },
-  {
-    "id": "openai/o3:batch",
-    "name": "OpenAI: o3 (batch)",
-    "provider": "openai",
-    "price_per_1k_input": 1e-06,
-    "price_per_1k_output": 4e-06,
-    "context_length": 200000,
     "updated_at": ""
   },
   {
