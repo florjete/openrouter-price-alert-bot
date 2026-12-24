@@ -1,5 +1,14 @@
 [
   {
+    "id": "tencent/hy4.1-flash",
+    "name": "Tencent: Hy4.1 flash",
+    "provider": "tencent",
+    "price_per_1k_input": 3.5e-08,
+    "price_per_1k_output": 1.405e-07,
+    "context_length": 1048576,
+    "updated_at": ""
+  },
+  {
     "id": "openai/gpt-6.2-cyber",
     "name": "OpenAI: GPT-6.2 Cyber",
     "provider": "openai",
@@ -147,8 +156,8 @@
     "id": "juice/juice-1",
     "name": "MagicPath: Juice 1",
     "provider": "juice",
-    "price_per_1k_input": 3.2e-06,
-    "price_per_1k_output": 1.76e-05,
+    "price_per_1k_input": 4e-06,
+    "price_per_1k_output": 2.2e-05,
     "context_length": 32000,
     "updated_at": ""
   },
@@ -174,8 +183,8 @@
     "id": "deepseek/deepseek-v4.1-flash-1214:batch",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
     "provider": "deepseek",
-    "price_per_1k_input": 2.4e-08,
-    "price_per_1k_output": 9.1e-08,
+    "price_per_1k_input": 2.5e-08,
+    "price_per_1k_output": 9.4e-08,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -183,8 +192,8 @@
     "id": "deepseek/deepseek-v4.1-flash-1214:tee",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
     "provider": "deepseek",
-    "price_per_1k_input": 5.5e-07,
-    "price_per_1k_output": 1.4e-06,
+    "price_per_1k_input": 2.1e-07,
+    "price_per_1k_output": 1.1e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -309,8 +318,8 @@
     "id": "amazon/ergo-1.0:batch",
     "name": "Amazon Ergo (batch)",
     "provider": "amazon",
-    "price_per_1k_input": 4.13e-07,
-    "price_per_1k_output": 1.239e-06,
+    "price_per_1k_input": 4.85e-07,
+    "price_per_1k_output": 1.466e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -426,8 +435,8 @@
     "id": "thinkingmachines/inkling-2-mini",
     "name": "Thinking Machines: Inkling 2 Mini",
     "provider": "thinkingmachines",
-    "price_per_1k_input": 6e-08,
-    "price_per_1k_output": 2.4e-07,
+    "price_per_1k_input": 2.475e-08,
+    "price_per_1k_output": 9.9e-08,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -552,8 +561,8 @@
     "id": "tencent/hy4-flash",
     "name": "Tencent: Hy4 flash",
     "provider": "tencent",
-    "price_per_1k_input": 7e-08,
-    "price_per_1k_output": 2.81e-07,
+    "price_per_1k_input": 3.5e-08,
+    "price_per_1k_output": 1.405e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -903,8 +912,8 @@
     "id": "deepseek/deepseek-v4.1-flash-1017:tee",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
     "provider": "deepseek",
-    "price_per_1k_input": 3e-07,
-    "price_per_1k_output": 1.2e-06,
+    "price_per_1k_input": 2.1e-07,
+    "price_per_1k_output": 1.1e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1380,8 +1389,8 @@
     "id": "~deepseek/deepseek-flash-latest:tee",
     "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
     "provider": "~deepseek",
-    "price_per_1k_input": 5.5e-07,
-    "price_per_1k_output": 1.4e-06,
+    "price_per_1k_input": 2.1e-07,
+    "price_per_1k_output": 1.1e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1914,15 +1923,6 @@
     "price_per_1k_input": 4.8e-08,
     "price_per_1k_output": 1.44e-07,
     "context_length": 1048576,
-    "updated_at": ""
-  },
-  {
-    "id": "thinkingmachines/inkling-small",
-    "name": "Thinking Machines: Inkling Small",
-    "provider": "thinkingmachines",
-    "price_per_1k_input": 4.5e-07,
-    "price_per_1k_output": 1.2e-06,
-    "context_length": 524288,
     "updated_at": ""
   },
   {
@@ -2631,8 +2631,8 @@
     "id": "deepseek/deepseek-v4-pro",
     "name": "DeepSeek: DeepSeek V4 Pro 0423",
     "provider": "deepseek",
-    "price_per_1k_input": 8.3669e-07,
-    "price_per_1k_output": 1.544e-06,
+    "price_per_1k_input": 8.7894e-07,
+    "price_per_1k_output": 1.5146e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2694,8 +2694,8 @@
     "id": "z-ai/glm-5.1",
     "name": "Z.ai: GLM 5.1",
     "provider": "z-ai",
-    "price_per_1k_input": 1.25e-06,
-    "price_per_1k_output": 4e-06,
+    "price_per_1k_input": 9.66e-07,
+    "price_per_1k_output": 3.036e-06,
     "context_length": 204800,
     "updated_at": ""
   },
@@ -2982,7 +2982,7 @@
     "id": "qwen/qwen3.5-35b-a3b",
     "name": "Qwen: Qwen3.5-35B-A3B",
     "provider": "qwen",
-    "price_per_1k_input": 1.5e-07,
+    "price_per_1k_input": 1.4e-07,
     "price_per_1k_output": 1e-06,
     "context_length": 262144,
     "updated_at": ""
@@ -4233,8 +4233,8 @@
     "id": "meta-llama/llama-3.1-8b-instruct",
     "name": "Meta: Llama 3.1 8B Instruct",
     "provider": "meta-llama",
-    "price_per_1k_input": 5e-08,
-    "price_per_1k_output": 8e-08,
+    "price_per_1k_input": 2e-08,
+    "price_per_1k_output": 4e-08,
     "context_length": 131072,
     "updated_at": ""
   },
