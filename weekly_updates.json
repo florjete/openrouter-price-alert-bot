@@ -382,5 +382,93 @@
       "Openrouter": [],
       "Typesafe": []
     }
+  },
+  {
+    "date": "2026-12-27",
+    "changes": {
+      "Moonshotai": [
+        "\ud83d\udcb8 [Kimi K3.1 Pro (TEE)](<https://openrouter.ai/chat?models=moonshotai/kimi-k3.1-pro:tee&noembed=1>) price dropped ($0.000024 \u2192 $0.000016)"
+      ],
+      "Tencent": [],
+      "Openai": [
+        "\ud83c\udd95 [gpt-oss-120b (TEE)](<https://openrouter.ai/chat?models=openai/gpt-oss-120b:tee&noembed=1>) added"
+      ],
+      "Anthropic": [],
+      "Subquadratic": [],
+      "Prime-intellect": [],
+      "Meta": [
+        "\ud83c\udd95 [Muse Glimmer 1.5 (TEE)](<https://openrouter.ai/chat?models=meta/muse-glimmer-1.5:tee&noembed=1>) added"
+      ],
+      "~google": [],
+      "Google": [],
+      "Mistralai": [
+        "\ud83c\udd95 [Mistral Nemo (TEE)](<https://openrouter.ai/chat?models=mistralai/mistral-nemo:tee&noembed=1>) added"
+      ],
+      "Nex-agi": [],
+      "Juice": [],
+      "Scaledown": [],
+      "Deepseek": [
+        "\ud83c\udd95 [DeepSeek V3.2 (TEE)](<https://openrouter.ai/chat?models=deepseek/deepseek-v3.2:tee&noembed=1>) added"
+      ],
+      "Qwen": [
+        "\ud83c\udd95 [Qwen3 Coder Next (TEE)](<https://openrouter.ai/chat?models=qwen/qwen3-coder-next:tee&noembed=1>) added",
+        "\ud83c\udd95 [Qwen3 VL 30B A3B Instruct (TEE)](<https://openrouter.ai/chat?models=qwen/qwen3-vl-30b-a3b-instruct:tee&noembed=1>) added",
+        "\ud83c\udd95 [Qwen3 30B A3B Instruct 2507 (TEE)](<https://openrouter.ai/chat?models=qwen/qwen3-30b-a3b-instruct-2507:tee&noembed=1>) added"
+      ],
+      "Minimax": [],
+      "~recursive": [],
+      "Recursive": [],
+      "Z-ai": [],
+      "Amazon": [],
+      "~moonshotai": [
+        "\ud83d\udcb8 [Kimi Pro Latest (TEE)](<https://openrouter.ai/chat?models=~moonshotai/kimi-pro-latest:tee&noembed=1>) price dropped ($0.000024 \u2192 $0.000016)"
+      ],
+      "Stepfun": [],
+      "Inclusionai": [],
+      "Upstage": [],
+      "Xiaomi": [],
+      "Thinkingmachines": [],
+      "Radixark": [],
+      "Baidu": [],
+      "Liquid": [],
+      "Kt": [],
+      "Ricursiveai": [],
+      "Motif-technologies": [],
+      "Particle-ai": [],
+      "Elorian": [],
+      "Reflection": [],
+      "Prism-ml": [],
+      "Nvidia": [],
+      "~unbiased": [],
+      "Perceptron": [],
+      "Fireworks": [],
+      "Aion-labs": [],
+      "Cohere": [],
+      "X-ai": [],
+      "~deepseek": [],
+      "Inference-net": [],
+      "~openai": [],
+      "Sakana": [],
+      "Ibm-granite": [],
+      "~z-ai": [],
+      "Bytedance-seed": [],
+      "~x-ai": [],
+      "~anthropic": [],
+      "Rekaai": [],
+      "Writer": [],
+      "Relace": [],
+      "Perplexity": [],
+      "Thedrummer": [],
+      "Bytedance": [],
+      "Cognitivecomputations": [],
+      "Tngtech": [],
+      "Morph": [],
+      "Meta-llama": [],
+      "Microsoft": [],
+      "Sao10k": [],
+      "Gryphe": [],
+      "Openrouter": [],
+      "Typesafe": []
+    }
   }
 ]
