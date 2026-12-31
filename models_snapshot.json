@@ -273,8 +273,8 @@
     "id": "qwen/qwen4-35b-a3b",
     "name": "Qwen: Qwen4 35B A3B",
     "provider": "qwen",
-    "price_per_1k_input": 6e-08,
-    "price_per_1k_output": 3.6e-07,
+    "price_per_1k_input": 2e-08,
+    "price_per_1k_output": 1.5e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -333,6 +333,15 @@
     "updated_at": ""
   },
   {
+    "id": "z-ai/glm-5.4:tee",
+    "name": "Z.ai: GLM 5.4 (TEE)",
+    "provider": "z-ai",
+    "price_per_1k_input": 1.4e-06,
+    "price_per_1k_output": 4.4e-06,
+    "context_length": 262144,
+    "updated_at": ""
+  },
+  {
     "id": "amazon/ergo-1.0",
     "name": "Amazon Ergo",
     "provider": "amazon",
@@ -345,8 +354,8 @@
     "id": "amazon/ergo-1.0:batch",
     "name": "Amazon Ergo (batch)",
     "provider": "amazon",
-    "price_per_1k_input": 4.96e-07,
-    "price_per_1k_output": 1.451e-06,
+    "price_per_1k_input": 4.4e-07,
+    "price_per_1k_output": 1.317e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -957,8 +966,8 @@
     "id": "reflection/beam-1.0-501b-a23b",
     "name": "Reflection: Beam 1.0 501B A23B",
     "provider": "reflection",
-    "price_per_1k_input": 1.25e-07,
-    "price_per_1k_output": 4e-07,
+    "price_per_1k_input": 2.6e-07,
+    "price_per_1k_output": 1e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1722,9 +1731,9 @@
     "id": "~z-ai/glm-latest:tee",
     "name": "Z.ai: GLM Latest (TEE)",
     "provider": "~z-ai",
-    "price_per_1k_input": 1.8e-06,
-    "price_per_1k_output": 5.75e-06,
-    "context_length": 1048576,
+    "price_per_1k_input": 1.4e-06,
+    "price_per_1k_output": 4.4e-06,
+    "context_length": 262144,
     "updated_at": ""
   },
   {
@@ -1785,8 +1794,8 @@
     "id": "qwen/qwen3.8-27b:batch",
     "name": "Qwen: Qwen3.8 27B (batch)",
     "provider": "qwen",
-    "price_per_1k_input": 1.6e-07,
-    "price_per_1k_output": 2e-06,
+    "price_per_1k_input": 1.2e-07,
+    "price_per_1k_output": 1.5e-06,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2640,8 +2649,8 @@
     "id": "deepseek/deepseek-v4-pro",
     "name": "DeepSeek: DeepSeek V4 Pro 0423",
     "provider": "deepseek",
-    "price_per_1k_input": 8.9908e-07,
-    "price_per_1k_output": 1.79816e-06,
+    "price_per_1k_input": 1.3e-06,
+    "price_per_1k_output": 2.6e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2748,8 +2757,8 @@
     "id": "google/gemma-4-31b-it",
     "name": "Google: Gemma 4 31B",
     "provider": "google",
-    "price_per_1k_input": 8.7e-08,
-    "price_per_1k_output": 1.46e-07,
+    "price_per_1k_input": 5.9e-08,
+    "price_per_1k_output": 9.8e-08,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -3690,24 +3699,6 @@
     "updated_at": ""
   },
   {
-    "id": "mistralai/codestral-2508",
-    "name": "Mistral: Codestral 2508",
-    "provider": "mistralai",
-    "price_per_1k_input": 3e-07,
-    "price_per_1k_output": 9e-07,
-    "context_length": 256000,
-    "updated_at": ""
-  },
-  {
-    "id": "mistralai/codestral-2508:batch",
-    "name": "Mistral: Codestral 2508 (batch)",
-    "provider": "mistralai",
-    "price_per_1k_input": 1.5e-07,
-    "price_per_1k_output": 4.5e-07,
-    "context_length": 256000,
-    "updated_at": ""
-  },
-  {
     "id": "qwen/qwen3-coder-30b-a3b-instruct",
     "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
     "provider": "qwen",
@@ -4083,15 +4074,6 @@
     "price_per_1k_input": 1e-06,
     "price_per_1k_output": 1e-06,
     "context_length": 127072,
-    "updated_at": ""
-  },
-  {
-    "id": "microsoft/phi-4",
-    "name": "Microsoft: Phi 4",
-    "provider": "microsoft",
-    "price_per_1k_input": 7e-08,
-    "price_per_1k_output": 1.4e-07,
-    "context_length": 16384,
     "updated_at": ""
   },
   {
