@@ -1,5 +1,14 @@
 [
   {
+    "id": "river/river-1-base",
+    "name": "River: River-1 Base",
+    "provider": "river",
+    "price_per_1k_input": 1e-06,
+    "price_per_1k_output": 5e-06,
+    "context_length": 1048576,
+    "updated_at": ""
+  },
+  {
     "id": "moonshotai/kimi-k3.2-flash",
     "name": "MoonshotAI: Kimi K3.2 Flash",
     "provider": "moonshotai",
@@ -147,8 +156,8 @@
     "id": "mistralai/mistral-5-flash",
     "name": "Mistral: Mistral 5 Flash",
     "provider": "mistralai",
-    "price_per_1k_input": 8.4e-08,
-    "price_per_1k_output": 2.4e-07,
+    "price_per_1k_input": 1.68e-07,
+    "price_per_1k_output": 4.8e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -156,8 +165,8 @@
     "id": "mistralai/mistral-5-nano",
     "name": "Mistral: Mistral 5 Nano",
     "provider": "mistralai",
-    "price_per_1k_input": 4.2e-08,
-    "price_per_1k_output": 1.2e-07,
+    "price_per_1k_input": 8.4e-08,
+    "price_per_1k_output": 2.4e-07,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -354,8 +363,8 @@
     "id": "amazon/ergo-1.0:batch",
     "name": "Amazon Ergo (batch)",
     "provider": "amazon",
-    "price_per_1k_input": 4.4e-07,
-    "price_per_1k_output": 1.317e-06,
+    "price_per_1k_input": 4.09e-07,
+    "price_per_1k_output": 1.226e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1587,8 +1596,8 @@
     "id": "google/gemini-3.8-flash",
     "name": "Google: Gemini 3.8 Flash",
     "provider": "google",
-    "price_per_1k_input": 8.25e-07,
-    "price_per_1k_output": 4.125e-06,
+    "price_per_1k_input": 1.65e-06,
+    "price_per_1k_output": 8.25e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1596,8 +1605,8 @@
     "id": "google/gemini-3.8-flash:batch",
     "name": "Google: Gemini 3.8 Flash (batch)",
     "provider": "google",
-    "price_per_1k_input": 3.75e-07,
-    "price_per_1k_output": 1.875e-06,
+    "price_per_1k_input": 7.5e-07,
+    "price_per_1k_output": 3.75e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1812,8 +1821,8 @@
     "id": "google/gemini-3.7-flash",
     "name": "Google: Gemini 3.7 Flash",
     "provider": "google",
-    "price_per_1k_input": 7.5e-07,
-    "price_per_1k_output": 3.75e-06,
+    "price_per_1k_input": 1.5e-06,
+    "price_per_1k_output": 7.5e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -1821,8 +1830,8 @@
     "id": "google/gemini-3.7-flash:batch",
     "name": "Google: Gemini 3.7 Flash (batch)",
     "provider": "google",
-    "price_per_1k_input": 3.75e-07,
-    "price_per_1k_output": 1.875e-06,
+    "price_per_1k_input": 7.5e-07,
+    "price_per_1k_output": 3.75e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2001,8 +2010,8 @@
     "id": "google/gemini-3.6-flash",
     "name": "Google: Gemini 3.6 Flash",
     "provider": "google",
-    "price_per_1k_input": 7.5e-07,
-    "price_per_1k_output": 3.75e-06,
+    "price_per_1k_input": 1.5e-06,
+    "price_per_1k_output": 7.5e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2010,8 +2019,8 @@
     "id": "google/gemini-3.6-flash:batch",
     "name": "Google: Gemini 3.6 Flash (batch)",
     "provider": "google",
-    "price_per_1k_input": 3.75e-07,
-    "price_per_1k_output": 1.875e-06,
+    "price_per_1k_input": 7.5e-07,
+    "price_per_1k_output": 3.75e-06,
     "context_length": 1048576,
     "updated_at": ""
   },
@@ -2595,7 +2604,7 @@
     "id": "qwen/qwen3.6-27b",
     "name": "Qwen: Qwen3.6 27B",
     "provider": "qwen",
-    "price_per_1k_input": 4.5e-07,
+    "price_per_1k_input": 3.2e-07,
     "price_per_1k_output": 3.2e-06,
     "context_length": 262144,
     "updated_at": ""
@@ -2757,8 +2766,8 @@
     "id": "google/gemma-4-31b-it",
     "name": "Google: Gemma 4 31B",
     "provider": "google",
-    "price_per_1k_input": 5.9e-08,
-    "price_per_1k_output": 9.8e-08,
+    "price_per_1k_input": 4.1e-08,
+    "price_per_1k_output": 6.9e-08,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -2991,8 +3000,8 @@
     "id": "qwen/qwen3.5-27b",
     "name": "Qwen: Qwen3.5-27B",
     "provider": "qwen",
-    "price_per_1k_input": 2.6e-07,
-    "price_per_1k_output": 2.6e-06,
+    "price_per_1k_input": 1.95e-07,
+    "price_per_1k_output": 1.56e-06,
     "context_length": 262144,
     "updated_at": ""
   },
@@ -3468,8 +3477,8 @@
     "id": "openai/gpt-oss-safeguard-20b",
     "name": "OpenAI: gpt-oss-safeguard-20b",
     "provider": "openai",
-    "price_per_1k_input": 1.7e-07,
-    "price_per_1k_output": 3.6e-07,
+    "price_per_1k_input": 7e-08,
+    "price_per_1k_output": 2e-07,
     "context_length": 131072,
     "updated_at": ""
   },
@@ -3954,8 +3963,8 @@
     "id": "google/gemma-3-4b-it",
     "name": "Google: Gemma 3 4B",
     "provider": "google",
-    "price_per_1k_input": 5e-08,
-    "price_per_1k_output": 1e-07,
+    "price_per_1k_input": 4e-08,
+    "price_per_1k_output": 5e-08,
     "context_length": 131072,
     "updated_at": ""
   },
